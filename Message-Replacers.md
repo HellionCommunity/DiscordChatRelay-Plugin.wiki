@@ -1,8 +1,5 @@
-## Message Replacer List
 
-
-
-#### Message Sent To GameServer
+### Message Sent To GameServer
 
  * **Description**
  	- This is the message in Discord that will be sent to the Game Server. 
@@ -21,7 +18,7 @@
 	
 
 ## 
-#### Message Sent To GameServer
+### Message Sent To GameServer
 
  * **Description**
  	- This is the message in Discord that will be sent to the Game Server. 
