@@ -11,27 +11,17 @@
 	* (%DiscordChannelName%)
  	* (%PlayersOnServerCount%)
  	
-* **Can Only Be Used In:**
-
-	* Message Sent To Discord
-	* Message Sent To GameServer
 	
-
 ## 
-### Message Sent To GameServer
+### Message Sent To Discord
 
  * **Description**
- 	- This is the message in Discord that will be sent to the Game Server. 
+ 	- This is the message in the Game Server that will be sent to Discord 
 
 * **Allowed Replacers:** 
 
 	* (%UserName%)	
 	* (%ChatMessage%)
  	* (%CurrentDateTime%)
-	* (%DiscordChannelName%)
  	* (%PlayersOnServerCount%)
  	
-* **Can Only Be Used In:**
-
-	* Message Sent To Discord
-	* Message Sent To GameServer
