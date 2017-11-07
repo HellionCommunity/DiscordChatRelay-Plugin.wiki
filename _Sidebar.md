@@ -1,0 +1,1 @@
+[Setting Up Your Bot](/BotSetup.md)
